@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="An offline beginner-friendly C programming learning website for first-year engineering students.">
+  <title>C Programming Learning Website</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <div id="app">
+    <header class="topbar">
+      <button id="menu-toggle" class="icon-button" type="button" aria-label="Open navigation" aria-controls="sidebar" aria-expanded="false">
+        <span aria-hidden="true">☰</span>
+      </button>
+      <a class="brand" href="#home">C Learning Hub</a>
+      <div class="topbar-actions">
+        <button id="theme-toggle" class="icon-button" type="button" aria-label="Switch to dark mode">
+          <span id="theme-icon" aria-hidden="true">🌙</span>
+        </button>
+      </div>
+    </header>
+
+    <aside id="sidebar" class="sidebar" aria-label="Course navigation">
+      <div class="sidebar-search">
+        <label for="site-search">Search all topics</label>
+        <input id="site-search" type="search" placeholder="Try “recursion”" autocomplete="off">
+        <div id="search-results" class="search-results" aria-live="polite"></div>
+      </div>
+      <nav id="course-nav" class="course-nav"></nav>
+    </aside>
+
+    <main id="main-content" class="main-content" tabindex="-1">
+      <div id="view" aria-live="polite"></div>
+    </main>
+  </div>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script src="js/data/module3.js"></script>
+  <script src="js/data/module4.js"></script>
+  <script src="js/data/module5.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
